@@ -1,0 +1,43 @@
+{
+    "name": "@paystream/core",
+    "version": "1.0.0",
+    "description": "Core protocol implementation for PayStream",
+    "main": "./dist/index.js",
+    "module": "./dist/index.mjs",
+    "types": "./dist/index.d.ts",
+    "exports": {
+        ".": {
+            "types": "./dist/index.d.ts",
+            "import": "./dist/index.mjs",
+            "require": "./dist/index.js"
+        }
+    },
+    "files": [
+        "dist"
+    ],
+    "scripts": {
+        "build": "tsup src/index.ts --format cjs,esm --dts",
+        "dev": "tsup src/index.ts --format cjs,esm --dts --watch",
+        "test": "vitest run",
+        "test:watch": "vitest"
+    },
+    "dependencies": {
+        "@erc7824/nitrolite": "^0.1.0",
+        "viem": "^2.0.0",
+        "eventemitter3": "^5.0.1"
+    },
+    "devDependencies": {
+        "tsup": "^8.0.1",
+        "vitest": "^1.0.0",
+        "@types/node": "^20.10.0"
+    },
+    "peerDependencies": {
+        "ws": "^8.0.0"
+    },
+    "keywords": [
+        "paystream",
+        "nitrolite",
+        "websocket",
+        "payments"
+    ]
+}

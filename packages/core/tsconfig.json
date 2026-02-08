@@ -1,0 +1,22 @@
+{
+    "extends": "../../tsconfig.base.json",
+    "compilerOptions": {
+        "incremental": false,
+        "composite": false,
+        "outDir": "./dist",
+        "rootDir": "./src",
+        "baseUrl": ".",
+        "lib": [
+            "DOM",
+            "ES2022"
+        ]
+    },
+    "include": [
+        "src/**/*"
+    ],
+    "exclude": [
+        "node_modules",
+        "dist",
+        "**/*.test.ts"
+    ]
+}

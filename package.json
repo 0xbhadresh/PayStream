@@ -1,0 +1,42 @@
+{
+  "name": "paystream",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Dynamic WebSocket Protocol with Nitrolite Payment Channels",
+  "workspaces": [
+    "packages/*",
+    "packages/demo/*"
+  ],
+  "scripts": {
+    "build": "npm run build --workspaces",
+    "dev": "npm run dev --workspaces --if-present",
+    "test": "npm run test --workspaces --if-present",
+    "demo:client": "npm run dev -w @paystream/demo-client",
+    "demo:server": "npm run dev -w @paystream/demo-server",
+    "lint": "eslint packages/*/src --ext .ts,.tsx",
+    "clean": "rm -rf packages/*/dist packages/*/node_modules"
+  },
+  "keywords": [
+    "websocket",
+    "nitrolite",
+    "erc-7824",
+    "x402",
+    "payments",
+    "state-channels",
+    "micropayments",
+    "web3"
+  ],
+  "author": "PayStream Team",
+  "license": "MIT",
+  "devDependencies": {
+    "@types/node": "^20.10.0",
+    "@types/ws": "^8.5.10",
+    "typescript": "^5.3.0",
+    "eslint": "^8.55.0",
+    "@typescript-eslint/eslint-plugin": "^6.13.0",
+    "@typescript-eslint/parser": "^6.13.0"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  }
+}
